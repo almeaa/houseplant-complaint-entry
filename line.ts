@@ -1,0 +1,2 @@
+// Keep the entry to one line, at most 20 words and 140 characters, with no trailing newline.
+export const entry = "Day 7, no water. The cactus thrives out of spite, the fern has accepted death, and I am photosynthesizing resentment."
